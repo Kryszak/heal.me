@@ -17,7 +17,7 @@ val mockkVersion = "1.14.13"
 val h2Version = "2.5.252"
 val loggingVersion = "3.0.5"
 val arrowVersion = "2.3.0.1"
-val liquibaseVersion = "5.0.4"
+val liquibaseVersion = "5.0.5"
 
 repositories {
     mavenCentral()
