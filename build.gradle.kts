@@ -11,7 +11,7 @@ plugins {
 group = "io.github.kryszak"
 version = "0.0.1-SNAPSHOT"
 
-val kotestVersion = "6.2.7"
+val kotestVersion = "6.3.0"
 val kotestArrowExtensionVersion = "2.0.0"
 val mockkVersion = "1.14.13"
 val h2Version = "2.6.260"
